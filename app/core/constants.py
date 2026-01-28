@@ -1,0 +1,4 @@
+# core/constants.py
+from uuid import UUID
+
+SYSTEM_USER_ID = UUID("00000000-0000-0000-0000-000000000001")
